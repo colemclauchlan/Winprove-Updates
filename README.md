@@ -8,6 +8,8 @@ This repository contains the installer, portable packages and update feed. The d
 
 Download the installer or portable ZIP from [Releases](https://github.com/colemclauchlan/Winprove-Updates/releases).
 
+**Software & Apps → Security** groups security tools alongside the existing download catalog.
+
 These are **unsigned development previews** for **Windows 10 2004 or later and Windows 11, x64**. The installer doesn't yet have a production Windows signing certificate.
 
 Setup can install for your Windows account or extract a portable copy to a folder. A separate portable ZIP is also available. Portable preferences stay in the adjacent `Data` folder; move it with the app.
@@ -103,6 +105,14 @@ Turn off **Show options after screenshot** to choose one automatic action: copy 
 The gallery supports multiple selections and select-all for the visible results. Delete asks for confirmation, then moves the selected files to the Recycle Bin. Favorite changes keep the selection, scroll position and thumbnails in place.
 
 ## Widgets
+
+**Sticky Notes** saves multiple notes on your PC as you type. Open **Widgets → Productivity → Sticky Notes** to edit them or show the selected note in the Bar, taskbar or desktop widget. Existing Quick Notes text carries over.
+
+**AI Activity** shows active coding sessions and remaining usage. Pin tasks below the quota rings or reopen saved chats from Favorites.
+
+**GitHub** shows repositories, open pull requests, review requests and assigned issues for your signed-in account.
+
+**Discord audio** shows voice participants and highlights who is speaking when Discord voice is connected.
 
 **Unit Converter** covers 13 quantity groups, including length, temperature, speed and data. Choose the units, enter an amount, swap the direction or copy the result. It works in the Bar, taskbar, desktop and Smart Stacks.
 
